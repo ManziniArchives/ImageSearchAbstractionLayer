@@ -1,1 +1,1 @@
-# ImageSearchAbstractionLayer
+# ImageSearchAbstract
